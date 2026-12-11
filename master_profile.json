@@ -1,0 +1,75 @@
+{
+  "name": "Yash Trapasiya",
+  "address": "Zietenstraße 60, 09130 Chemnitz, Deutschland",
+  "phone": "+49 15565 819192",
+  "email": "yashtrapasiya28@gmail.com",
+  "linkedin": "",
+  "github": "",
+  "work_permit": "Gültige Arbeitserlaubnis in Deutschland vorhanden",
+  "availability": "Verfügbar für Werkstudententätigkeiten, Praktika oder studentische Nebenjobs",
+  "default_summary_de": "Student im Master Automotive Software Engineering an der TU Chemnitz mit großem Interesse an IT-Projektmanagement, Softwareentwicklung und IT-Support. Fundierter akademischer Hintergrund in Computer Engineering gepaart mit praktischer Erfahrung in der Android- und Webentwicklung (Full-Stack). Lösungsorientiert, zuverlässig und stark in der Teamarbeit. Gültige Arbeitserlaubnis in Deutschland vorhanden.",
+  "education": [
+    {
+      "degree": "M.Sc. Automotive Software Engineering",
+      "institution": "TU Chemnitz, Deutschland",
+      "period": "Sept. 2026 – heute (laufend)",
+      "details": ""
+    },
+    {
+      "degree": "B.Tech Computer Engineering",
+      "institution": "Indus University, Indien",
+      "period": "2021 – 2025",
+      "details": "Abschlussnote (CGPA): 9,3"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Studentische Nebenjobs & Logistik",
+      "company": "BMW Leipzig | Flink | Ahorn Hotel Oberhof, Deutschland",
+      "period": "Dez. 2025 – Juli 2026",
+      "bullets": [
+        "Praxiserfahrung im deutschen Arbeitsumfeld mit Fokus auf Prozessstandards, Kommunikation und Kundenservice.",
+        "Teamarbeit und zuverlässige Aufgabenerfüllung in dynamischen Arbeitsumgebungen."
+      ]
+    },
+    {
+      "role": "Praktikant Android-Entwicklung",
+      "company": "Sensussoft Software Pvt. Ltd., Surat, Indien",
+      "period": "Vor 2025 (અહીં ચોક્કસ મહિનો-વર્ષ લખી શકો)",
+      "bullets": [
+        "Entwicklung, Anpassung und Test von Android-Anwendungsfunktionen im agilen Softwareteam.",
+        "Zusammenarbeit mit Entwicklern zur Problemlösung und Verbesserung der Softwarequalität."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered Photoshop Web Application",
+      "bullets": [
+        "Full-Stack-Entwicklung: Umsetzung einer Webanwendung basierend auf dem MERN-Stack.",
+        "KI & Integration: Erfolgreiche Integration der Gemini-KI-API und Implementierung einer Telegram-Bot-Anbindung zur Funktionserweiterung."
+      ]
+    }
+  ],
+  "skills": {
+    "it_software": [
+      "Android-Entwicklung",
+      "MERN-Stack (MongoDB, Express, React, Node.js)",
+      "KI-API-Integration (Gemini API)",
+      "Telegram-Bot-Anbindung",
+      "CRM-Grundverständnis"
+    ],
+    "soft_skills": [
+      "Schnelle Auffassungsgabe",
+      "Projektkoordination",
+      "Pünktlichkeit",
+      "Ausgeprägte Teamfähigkeit"
+    ],
+    "languages": [
+      "Gujarati (Muttersprache)",
+      "Englisch (fließend)",
+      "Deutsch (B1)"
+    ],
+    "certificates": []
+  }
+}
