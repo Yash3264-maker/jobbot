@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 # નોંધ: નીચે ડબલ ક્વોટ્સ ("...") ની અંદર તમારી અસલી Key અને App Password મૂકજો.
 # (જો GitHub Actions માં ચલાવો તો Environment Variables આપમેળે વાંચી લેશે.)
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-GMAIL_EMAIL = os.environ.get("GMAIL_EMAIL", "yashtrapasiya28@gmail.com")
+GMAIL_EMAIL = os.environ.get("GMAIL_EMAIL", "")
 GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "")
 
 MIN_MATCH_SCORE = 8  # Auto-Send માટે 8 રાખવું સુરક્ષિત છે (વધુ જોબ્સ માટે 7 કરી શકો)
